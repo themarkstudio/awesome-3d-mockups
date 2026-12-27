@@ -30,6 +30,7 @@ you use anything.
 
 - [free-3d-mockup-templates](https://github.com/themarkstudio/free-3d-mockup-templates) — 18 blank product models (boxes, cans, bottles, cups, mugs, bags, signs, vehicles) as GLB, true to size. CC0. *(Made by us.)*
 - [Poly Haven](https://polyhaven.com/models) — High-quality scanned and modelled props, furniture, tools. CC0.
+- [Horrd pantry and packaging](https://horrd.com/models/kitchen-props/#group-5) — Coffee bags, cereal boxes, cartons and jars in GLB and editable Blender formats. CC0.
 - [Khronos glTF Sample Assets](https://github.com/KhronosGroup/glTF-Sample-Assets) — Reference glTF models (cars, shoes, watches, furniture); licence per model, mostly CC0 / CC BY 4.0; some carry the Khronos logo.
 - [Poly Pizza](https://poly.pizza) — Thousands of low-poly models. CC0 and CC BY.
 - [Sketchfab](https://sketchfab.com/search?features=downloadable&type=models) — The largest library; filter by *Downloadable* and by licence. Avoid *NonCommercial* and *NoDerivatives* for mockups.
